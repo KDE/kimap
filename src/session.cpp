@@ -268,10 +268,10 @@ void SessionPrivate::responseReceived(const Response &response)
     }
 
     // Track UTF8=ACCEPT being enabled (RFC 9755). Capability names are
-    // case-insensitive, so squash to upper case before comparing.
+    // case-insensitive, so compare them case-insensitively.
     if (tag == "*" && code == "ENABLED") {
         for (int i = 2; i < response.content.size(); ++i) {
-            if (response.content[i].toString().toUpper() == "UTF8=ACCEPT") {
+            if (response.content[i].toString().compare("UTF8=ACCEPT", Qt::CaseInsensitive) == 0) {
                 utf8Enabled = true;
             }
         }
