@@ -44,6 +44,8 @@ public:
     [[nodiscard]] QString mailBox() const;
 
 protected:
+    /*!
+     */
     void doStart() override;
 };
 

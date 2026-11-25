@@ -31,6 +31,8 @@ public:
      */
     using Ptr = QSharedPointer<SessionUiProxy>;
 
+    /*!
+     */
     virtual ~SessionUiProxy();
     /*!
      * Show an SSL error and ask the user whether it should be ignored or not.

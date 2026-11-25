@@ -59,6 +59,8 @@ public:
     [[nodiscard]] QString destinationMailBox() const;
 
 protected:
+    /*!
+     */
     void doStart() override;
 };
 

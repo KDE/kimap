@@ -121,7 +121,11 @@ public:
     [[nodiscard]] qint64 uid() const;
 
 protected:
+    /*!
+     */
     void doStart() override;
+    /*!
+     */
     void handleResponse(const Response &response) override;
 };
 

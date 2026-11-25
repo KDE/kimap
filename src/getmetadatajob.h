@@ -61,6 +61,8 @@ public:
      *
      */
     explicit GetMetaDataJob(Session *session);
+    /*!
+     */
     ~GetMetaDataJob() override;
 
     /*!
@@ -210,7 +212,11 @@ public:
     [[nodiscard]] QHash<QString, QMap<QByteArray, QByteArray>> allMetaDataForMailboxes() const;
 
 protected:
+    /*!
+     */
     void doStart() override;
+    /*!
+     */
     void handleResponse(const Response &response) override;
 };
 

@@ -7,3 +7,9 @@
 
     \brief A job-based API for interacting with IMAP servers.
 */
+
+/*!
+    \namespace KIMAP
+    \inmodule KIMAP
+    \brief The KIMAP namespace contains the classes of the KIMAP module.
+*/

@@ -71,7 +71,11 @@ public:
     [[nodiscard]] quint64 newHighestModSeq() const;
 
 protected:
+    /*!
+     */
     void doStart() override;
+    /*!
+     */
     void handleResponse(const Response &response) override;
 };
 

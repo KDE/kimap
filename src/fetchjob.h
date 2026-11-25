@@ -29,18 +29,37 @@ using MessageFlags = QList<QByteArray>;
 
 using MessageAttribute = std::pair<QByteArray, QVariant>;
 
+/*!
+ * \class KIMAP::Message
+ * \inmodule KIMAP
+ * \inheaderfile KIMAP/FetchJob
+ */
 struct Message {
+    /*!
+     */
     inline bool operator==(const Message &other) const
     {
         return std::tie(uid, size, flags, attributes, parts, message)
             == std::tie(other.uid, other.size, other.flags, other.attributes, other.parts, other.message);
     }
 
+    /*!
+     */
     qint64 uid = -1;
+    /*!
+     */
     qint64 size = 0;
+    /*!
+     */
     MessageFlags flags;
+    /*!
+     */
     QMap<QByteArray, QVariant> attributes;
+    /*!
+     */
     MessageParts parts;
+    /*!
+     */
     std::shared_ptr<KMime::Message> message;
 };
 
@@ -302,7 +321,11 @@ Q_SIGNALS:
     void messageExpunged(KIMAP::ImapSet::Id sequence);
 
 protected:
+    /*!
+     */
     void doStart() override;
+    /*!
+     */
     void handleResponse(const Response &response) override;
 };
 

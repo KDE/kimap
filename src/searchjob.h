@@ -211,6 +211,8 @@ public:
      *
      */
     explicit SearchJob(Session *session);
+    /*!
+     */
     ~SearchJob() override;
 
     /*!
@@ -260,7 +262,11 @@ public:
     void setTerm(const Term &term);
 
 protected:
+    /*!
+     */
     void doStart() override;
+    /*!
+     */
     void handleResponse(const Response &response) override;
 };
 

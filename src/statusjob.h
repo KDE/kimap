@@ -34,6 +34,8 @@ public:
      *
      */
     explicit StatusJob(Session *session);
+    /*!
+     */
     ~StatusJob() override;
 
     /*!
@@ -56,7 +58,11 @@ public:
     [[nodiscard]] QList<std::pair<QByteArray, qint64>> status() const;
 
 protected:
+    /*!
+     */
     void doStart() override;
+    /*!
+     */
     void handleResponse(const Response &response) override;
 };
 

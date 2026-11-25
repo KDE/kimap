@@ -34,11 +34,15 @@ struct KIMAP_EXPORT MailBoxDescriptor {
      */
     QChar separator;
 
+    /*!
+     */
     inline bool operator==(const MailBoxDescriptor &other) const
     {
         return other.name == name && other.separator == separator;
     }
 
+    /*!
+     */
     inline bool operator<(const MailBoxDescriptor &other) const
     {
         return other.name < name || (other.name == name && other.separator < separator);
@@ -46,6 +50,9 @@ struct KIMAP_EXPORT MailBoxDescriptor {
 };
 
 /*!
+ * \namespace KIMAP::ListReturnOptions
+ * \inmodule KIMAP
+ * \inheaderfile KIMAP/ListJob
  * List return options, require LIST-EXTENDED support
  * \value Subscribed adds \Subscribed flags in the response
  * \value Children adds \HasChildren and \HasNoChildren flags in the response
@@ -54,14 +61,41 @@ struct KIMAP_EXPORT MailBoxDescriptor {
  */
 namespace ListReturnOptions
 {
+/*!
+ * \class KIMAP::ListReturnOptions::Subscribed
+ * \inmodule KIMAP
+ * \inheaderfile KIMAP/ListJob
+ */
 struct Subscribed { };
+/*!
+ * \class KIMAP::ListReturnOptions::Children
+ * \inmodule KIMAP
+ * \inheaderfile KIMAP/ListJob
+ */
 struct Children { };
+/*!
+ * \class KIMAP::ListReturnOptions::Status
+ * \inmodule KIMAP
+ * \inheaderfile KIMAP/ListJob
+ */
 struct Status {
+    /*!
+     */
     bool messages = false;
+    /*!
+     */
     bool uidNext = false;
+    /*!
+     */
     bool uidValidity = false;
+    /*!
+     */
     bool unseen = false;
+    /*!
+     */
     bool deleted = false;
+    /*!
+     */
     bool size = false;
 };
 }
@@ -159,7 +193,11 @@ Q_SIGNALS:
                                  const QList<std::optional<MailboxStatus>> &status);
 
 protected:
+    /*!
+     */
     void doStart() override;
+    /*!
+     */
     void handleResponse(const Response &response) override;
 
 private:

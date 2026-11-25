@@ -32,6 +32,8 @@ class KIMAP_EXPORT Job : public KJob
     friend class SessionPrivate;
 
 public:
+    /*!
+     */
     ~Job() override;
 
     /*!
@@ -39,6 +41,8 @@ public:
      */
     [[nodiscard]] Session *session() const;
 
+    /*!
+     */
     void start() override;
 
 private:
@@ -47,17 +51,27 @@ private:
     virtual void connectionLost();
 
 protected:
+    /*!
+     */
     enum HandlerResponse {
         Handled = 0,
         NotHandled
     };
 
+    /*!
+     */
     HandlerResponse handleErrorReplies(const Response &response);
 
+    /*!
+     */
     KIMAP_NO_EXPORT explicit Job(Session *session);
     // exported for MockJob
+    /*!
+     */
     explicit Job(JobPrivate &dd);
 
+    /*!
+     */
     JobPrivate *const d_ptr;
 };
 

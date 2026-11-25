@@ -37,6 +37,8 @@ public:
      *
      */
     explicit IdJob(Session *session);
+    /*!
+     */
     ~IdJob() override;
 
     /*!
@@ -44,7 +46,11 @@ public:
     void setField(const QByteArray &name, const QByteArray &value);
 
 protected:
+    /*!
+     */
     void doStart() override;
+    /*!
+     */
     void handleResponse(const Response &response) override;
 };
 

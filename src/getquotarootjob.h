@@ -49,6 +49,8 @@ public:
      *
      */
     explicit GetQuotaRootJob(Session *session);
+    /*!
+     */
     ~GetQuotaRootJob() override;
 
     /*!
@@ -123,7 +125,11 @@ public:
     [[nodiscard]] QMap<QByteArray, qint64> allLimits(const QString &root) const;
 
 protected:
+    /*!
+     */
     void doStart() override;
+    /*!
+     */
     void handleResponse(const Response &response) override;
 };
 

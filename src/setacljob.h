@@ -101,6 +101,8 @@ public:
     [[nodiscard]] QByteArray identifier() const;
 
 protected:
+    /*!
+     */
     void doStart() override;
 };
 

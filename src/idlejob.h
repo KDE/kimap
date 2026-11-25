@@ -126,7 +126,11 @@ Q_SIGNALS:
     void mailBoxMessageFlagsChanged(KIMAP::IdleJob *job, qint64 uid);
 
 protected:
+    /*!
+     */
     void doStart() override;
+    /*!
+     */
     void handleResponse(const Response &response) override;
 };
 

@@ -177,7 +177,11 @@ public:
     [[nodiscard]] qint64 maxAcceptedSize();
 
 protected:
+    /*!
+     */
     void doStart() override;
+    /*!
+     */
     void handleResponse(const Response &response) override;
 };
 

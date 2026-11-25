@@ -80,6 +80,8 @@ public:
     /*!
      */
     explicit LoginJob(Session *session);
+    /*!
+     */
     ~LoginJob() override;
 
     /*!
@@ -151,8 +153,14 @@ public:
     void setAuthenticationMode(AuthenticationMode mode);
 
 protected:
+    /*!
+     */
     void doStart() override;
+    /*!
+     */
     void handleResponse(const Response &response) override;
+    /*!
+     */
     void connectionLost() override;
 };
 

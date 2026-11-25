@@ -108,7 +108,11 @@ public:
     [[nodiscard]] QList<Acl::Rights> possibleRights();
 
 protected:
+    /*!
+     */
     void doStart() override;
+    /*!
+     */
     void handleResponse(const Response &response) override;
 };
 

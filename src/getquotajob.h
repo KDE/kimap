@@ -49,6 +49,8 @@ public:
      *
      */
     explicit GetQuotaJob(Session *session);
+    /*!
+     */
     ~GetQuotaJob() override;
 
     /*!
@@ -72,7 +74,11 @@ public:
     [[nodiscard]] QString root() const;
 
 protected:
+    /*!
+     */
     void doStart() override;
+    /*!
+     */
     void handleResponse(const Response &response) override;
 };
 

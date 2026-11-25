@@ -159,7 +159,11 @@ Q_SIGNALS:
     void modified(const QMap<qint64, KIMAP::Message> &messages);
 
 protected:
+    /*!
+     */
     void doStart() override;
+    /*!
+     */
     void handleResponse(const Response &response) override;
 };
 

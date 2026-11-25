@@ -101,6 +101,8 @@ public:
     [[nodiscard]] ServerCapability serverCapability() const;
 
 protected:
+    /*!
+     */
     KIMAP_NO_EXPORT explicit MetaDataJobBase(JobPrivate &dd);
 };
 

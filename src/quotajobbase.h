@@ -86,6 +86,8 @@ public:
     [[nodiscard]] qint64 limit(const QByteArray &resource);
 
 protected:
+    /*!
+     */
     KIMAP_NO_EXPORT explicit QuotaJobBase(JobPrivate &dd);
 };
 

@@ -42,6 +42,8 @@ public:
      *
      */
     explicit AclJobBase(Session *session);
+    /*!
+     */
     ~AclJobBase() override;
 
     /*!
@@ -69,6 +71,8 @@ public:
     [[nodiscard]] QString mailBox() const;
 
 protected:
+    /*!
+     */
     KIMAP_NO_EXPORT explicit AclJobBase(JobPrivate &dd);
 };
 
