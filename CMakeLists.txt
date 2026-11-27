@@ -143,10 +143,11 @@ ecm_set_disabled_deprecation_versions(QT 6.12.0
      KF 6.32.0
 )
 add_definitions(-DQT_NO_EMIT)
-add_definitions(-DQT_NO_JAVA_STYLE_ITERATORS)
-add_definitions(-DQT_LEAN_HEADERS=2)
 if(ECM_VERSION VERSION_GREATER_EQUAL "6.33.0")
-    add_definitions(-DQT_NO_QPAIR)
+    add_compile_definitions(QT_ENABLE_STRICT_MODE_UP_TO=0x060C00)
+else()
+    add_definitions(-DQT_NO_JAVA_STYLE_ITERATORS)
+    add_definitions(-DQT_LEAN_HEADERS=2)
 endif()
 
 option(USE_UNITY_CMAKE_SUPPORT "Use UNITY cmake support (speedup compile time)" OFF)
