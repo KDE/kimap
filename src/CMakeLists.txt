@@ -229,7 +229,11 @@ install(
 install(FILES ${KIMAP_CamelCase_HEADERS} DESTINATION ${KDE_INSTALL_INCLUDEDIR}/KPim6/KIMAP/KIMAP COMPONENT Devel)
 
 ecm_qt_install_logging_categories(EXPORT KIMAP FILE kimap.categories DESTINATION ${KDE_INSTALL_LOGGINGCATEGORIESDIR})
-ecm_generate_qdoc(KPim6IMAP kimap.qdocconf)
+ecm_generate_qdoc(KPim6IMAP kimap.qdocconf
+    HEADERS
+        ${KIMAP_HEADERS}
+        kimap_qdocmoduleheader.h
+)
 
 ecm_add_installed_library_check(KPim6IMAP
     PACKAGE_NAME "KPim6IMAP"
