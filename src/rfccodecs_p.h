@@ -11,16 +11,13 @@
 
 #include <QString>
 
-/*!
- * \namespace KIMAP
- * \inmodule KIMAP
- * \brief Provides handlers for various RFC/MIME encodings.
- *
- * \internal
+/*
+ * Provides handlers for various RFC/MIME encodings.
  */
 namespace KIMAP
 {
 /*!
+  \internal
   Converts an Unicode IMAP mailbox to a QByteArray which can be used in
   IMAP communication.
 
@@ -31,6 +28,7 @@ namespace KIMAP
 [[nodiscard]] QByteArray encodeImapFolderName(const QByteArray &src, bool utf8Enabled = false);
 
 /*!
+  \internal
   Converts a wire-format IMAP mailbox to a UTF8-encoded QByteArray.
 
   \a inSrc is the QByteArray containing the Unicode path.
@@ -47,6 +45,7 @@ namespace KIMAP
 [[nodiscard]] QByteArray decodeImapFolderName(const QByteArray &inSrc, bool utf8Enabled);
 
 /*!
+  \internal
   Converts an Unicode IMAP mailbox to a QString which can be used in
   IMAP communication.
 
@@ -55,6 +54,7 @@ namespace KIMAP
 [[nodiscard]] QString encodeImapFolderName(const QString &src, bool utf8Enabled = false);
 
 /*!
+  \internal
   Converts a wire-encoded IMAP mailbox to a Unicode QString.
 
   \a inSrc is the QString containing the Unicode path.
@@ -68,6 +68,7 @@ namespace KIMAP
 [[nodiscard]] QString decodeImapFolderName(const QString &inSrc, bool utf8Enabled);
 
 /*!
+  \internal
   Replaces " with \" and \ with \\ " and \ characters.
 
   \a src is the QString to quote.
@@ -75,6 +76,7 @@ namespace KIMAP
 [[nodiscard]] QString quoteIMAP(QStringView src);
 
 /*!
+  \internal
   Replaces " with \" and \ with \\ " and \ characters.
 
   \a src is the QString to quote.

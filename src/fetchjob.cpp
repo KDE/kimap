@@ -211,7 +211,7 @@ void FetchJob::doStart()
     d->tags << d->sessionInternal()->sendCommand(command, parameters);
 }
 
-/*!
+/*
  * Replaces existing ContentTransferEncoding header in \head() with 8Bit encoding.
  * \Note If you need to access parsed fields, you need to call parse() again
  */
