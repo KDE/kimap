@@ -28,7 +28,6 @@ target_link_libraries(
     Qt::Network
     Qt::Core
     KF6::CoreAddons
-    KF6::KIOCore
     KF6::I18n
 )
 
