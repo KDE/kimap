@@ -1,0 +1,283 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: kimap\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-06 00:48+0000\n"
+"PO-Revision-Date: 2026-12-12 13:25+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: acljobbase.cpp:56
+#, kde-format
+msgid "AclJobBase"
+msgstr "AclJobBase"
+
+#: appendjob.cpp:37
+#, kde-format
+msgid "Append"
+msgstr "Qöşiş"
+
+#: capabilitiesjob.cpp:32
+#, kde-format
+msgid "Capabilities"
+msgstr "Imkoniyatlar"
+
+#: closejob.cpp:32
+#, kde-format
+msgid "Close"
+msgstr "Yopiş"
+
+#: copyjob.cpp:38
+#, kde-format
+msgid "Copy"
+msgstr "Nusxalaş"
+
+#: createjob.cpp:33
+#, kde-format
+msgid "Create"
+msgstr "Yaratiş"
+
+#: deleteacljob.cpp:34
+#, kde-format
+msgid "DeleteAclJob"
+msgstr "DeleteAclJob"
+
+#: deletejob.cpp:33
+#, kde-format
+msgid "Delete"
+msgstr "Öçiriş"
+
+#: enablejob.cpp:31 loginjob.cpp:251
+#, kde-format
+msgid "Enable"
+msgstr "Yoqiş"
+
+#: expungejob.cpp:37
+#, kde-format
+msgid "Expunge"
+msgstr "Tozalaş (Expunge)"
+
+#: fetchjob.cpp:62
+#, kde-format
+msgid "Fetch"
+msgstr "Oliş"
+
+#: getacljob.cpp:34
+#, kde-format
+msgid "GetAcl"
+msgstr "GetAcl"
+
+#: getmetadatajob.cpp:40
+#, kde-format
+msgid "GetMetaData"
+msgstr "GetMetaData"
+
+#: getmetadatajob.cpp:61
+#, kde-format
+msgid "GetAnnotation"
+msgstr "GetAnnotation"
+
+#: getquotajob.cpp:33
+#, kde-format
+msgid "GetQuota"
+msgstr "GetQuota"
+
+#: getquotarootjob.cpp:37
+#, kde-format
+msgid "GetQuotaRoot"
+msgstr "GetQuotaRoot"
+
+#: idjob.cpp:32
+#, kde-format
+msgid "Id"
+msgstr "Id"
+
+#: idlejob.cpp:62
+#, kde-format
+msgctxt "name of the idle job"
+msgid "Idle"
+msgstr "Kutiş"
+
+#: job.cpp:19
+#, kde-format
+msgid "Job"
+msgstr "Vazifa"
+
+#: job.cpp:54 loginjob.cpp:607
+#, kde-format
+msgid "Connection to server lost."
+msgstr "Server bilan aloqa uzildi."
+
+#: job.cpp:65 loginjob.cpp:436 setmetadatajob.cpp:121
+#, kde-format
+msgid "%1 failed, malformed reply from the server."
+msgstr "%1 muvaffaqiyatsiz tugadi, serverdan notöğri javob keldi."
+
+#: job.cpp:68 loginjob.cpp:303 setmetadatajob.cpp:104 setmetadatajob.cpp:124
+#, kde-format
+msgid "%1 failed, server replied: %2"
+msgstr "%1 muvaffaqiyatsiz tugadi, server javobi: %2"
+
+#: listjob.cpp:79
+#, kde-format
+msgid "List"
+msgstr "Röyxat"
+
+#: listrightsjob.cpp:35
+#, kde-format
+msgid "ListRights"
+msgstr "ListRights"
+
+#: loginjob.cpp:142 loginjob.cpp:245
+#, kde-format
+msgid "Login"
+msgstr "Kiriş"
+
+#: loginjob.cpp:197
+#, kde-format
+msgid "IMAP session in the wrong state for authentication"
+msgstr "IMAP seansi autentifikatsiya uçun notöğri holatda"
+
+#: loginjob.cpp:247
+#, kde-format
+msgid "Capability"
+msgstr "Imkoniyat"
+
+#: loginjob.cpp:249
+#, kde-format
+msgid "StartTls"
+msgstr "StartTls"
+
+#: loginjob.cpp:366
+#, kde-format
+msgid "STARTTLS is not supported by the server, try using SSL/TLS instead."
+msgstr ""
+"Server STARTTLSʼni qöllab-quvvatlamaydi, buning örniga SSL/TLSʼdan "
+"foydalanib köring."
+
+#: loginjob.cpp:379
+#, kde-format
+msgid "Internal error, tried to login before encryption"
+msgstr "Içki xatolik, şifrlaşdan oldin kirişga urinildi"
+
+#: loginjob.cpp:388
+#, kde-format
+msgid "Login failed, plain login is disabled by the server."
+msgstr "Kiriş muvaffaqiyatsiz tugadi, oddiy kiriş server tomonidan öçirilgan."
+
+#: loginjob.cpp:407
+#, kde-format
+msgid "Login failed, authentication mode %1 is not supported by the server."
+msgstr ""
+"Kiriş muvaffaqiyatsiz tugadi, %1 autentifikatsiya rejimi server tomonidan "
+"qöllab-quvvatlanmaydi."
+
+#: loginjob.cpp:446
+#, kde-format
+msgid "Login failed, client cannot initialize the SASL library."
+msgstr ""
+"Kiriş muvaffaqiyatsiz tugadi, mijoz SASL kutubxonasini initsializatsiya qila "
+"olmayapti."
+
+#: loginjob.cpp:545
+#, kde-format
+msgid "Login failed, TLS negotiation failed."
+msgstr "Kiriş muvaffaqiyatsiz tugadi, TLS kelişuvi muvaffaqiyatsiz tugadi."
+
+#: loginjob.cpp:603
+#, kde-format
+msgid "SSL handshake failed."
+msgstr "SSL aloqa örnatiş (handshake) muvaffaqiyatsiz tugadi."
+
+#: logoutjob.cpp:30
+#, kde-format
+msgid "Logout"
+msgstr "Çiqiş"
+
+#: metadatajobbase.cpp:53
+#, kde-format
+msgid "MetaDataJobBase"
+msgstr "MetaDataJobBase"
+
+#: movejob.cpp:38
+#, kde-format
+msgid "Move"
+msgstr "Köçiriş"
+
+#: myrightsjob.cpp:34
+#, kde-format
+msgid "MyRights"
+msgstr "MyRights"
+
+#: namespacejob.cpp:65
+#, kde-format
+msgid "Namespace"
+msgstr "Nomlar fazosi"
+
+#: quotajobbase.cpp:34
+#, kde-format
+msgid "QuotaJobBase"
+msgstr "QuotaJobBase"
+
+#: renamejob.cpp:34
+#, kde-format
+msgid "Rename"
+msgstr "Qayta nomlaş"
+
+#: searchjob.cpp:269
+#, kde-format
+msgctxt "Name of the search job"
+msgid "Search"
+msgstr "Qidiriş"
+
+#: selectjob.cpp:73
+#, kde-format
+msgctxt "name of the select job"
+msgid "Select"
+msgstr "Tanlaş"
+
+#: setacljob.cpp:31
+#, kde-format
+msgid "SetAcl"
+msgstr "SetAcl"
+
+#: setmetadatajob.cpp:40
+#, kde-format
+msgid "SetMetaData"
+msgstr "SetMetaData"
+
+#: setquotajob.cpp:38
+#, kde-format
+msgid "SetQuota"
+msgstr "SetQuota"
+
+#: statusjob.cpp:36
+#, kde-format
+msgctxt "name of the status job"
+msgid "Status"
+msgstr "Holat"
+
+#: storejob.cpp:74
+#, kde-format
+msgid "Store"
+msgstr "Saqlaş"
+
+#: subscribejob.cpp:33
+#, kde-format
+msgid "Subscribe"
+msgstr "Obuna böliş"
+
+#: unsubscribejob.cpp:33
+#, kde-format
+msgid "Unsubscribe"
+msgstr "Obunani bekor qiliş"
