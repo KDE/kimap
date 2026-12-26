@@ -11,16 +11,16 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-06 00:48+0000\n"
-"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: \n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 22.12.3\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Lokalize 22.12.3\n"
 
 #: acljobbase.cpp:56
 #, kde-format
@@ -146,7 +146,7 @@ msgstr "ListRights"
 #: loginjob.cpp:142 loginjob.cpp:245
 #, kde-format
 msgid "Login"
-msgstr "Ierakstīties"
+msgstr "Pierakstīties"
 
 #: loginjob.cpp:197
 #, kde-format
@@ -171,28 +171,29 @@ msgstr "Serveris neatbalsta STARTTLS, mēģiniet tā vietā SSL/TLS."
 #: loginjob.cpp:379
 #, kde-format
 msgid "Internal error, tried to login before encryption"
-msgstr "Iekšēja kļūda, mēģināja ierakstīties pirms šifrēšanas"
+msgstr "Iekšēja kļūda, mēģināja pierakstīties pirms šifrēšanas"
 
 #: loginjob.cpp:388
 #, kde-format
 msgid "Login failed, plain login is disabled by the server."
-msgstr "Neizdevās ierakstīties, serveris ir izslēdzis vienkāršo ierakstīšanos."
+msgstr ""
+"Neizdevās pierakstīties, serveris ir izslēdzis vienkāršo pierakstīšanos."
 
 #: loginjob.cpp:407
 #, kde-format
 msgid "Login failed, authentication mode %1 is not supported by the server."
 msgstr ""
-"Neizdevās ierakstīties, serveris neatbalsta autentificēšanas režīmu „%1“."
+"Neizdevās pierakstīties, serveris neatbalsta autentificēšanas režīmu „%1“."
 
 #: loginjob.cpp:446
 #, kde-format
 msgid "Login failed, client cannot initialize the SASL library."
-msgstr "Neizdevās ierakstīties, klients nevarēja inicializēt SASL bibliotēku."
+msgstr "Neizdevās pierakstīties, klients nevarēja inicializēt SASL bibliotēku."
 
 #: loginjob.cpp:545
 #, kde-format
 msgid "Login failed, TLS negotiation failed."
-msgstr "Neizdevās ierakstīties, neveiksmīga TLS vienošanās."
+msgstr "Neizdevās pierakstīties, neveiksmīga TLS vienošanās."
 
 #: loginjob.cpp:603
 #, kde-format
