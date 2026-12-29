@@ -173,7 +173,7 @@ void SessionPrivate::jobDone(KJob *job)
 
 void SessionPrivate::jobDestroyed(QObject *job)
 {
-    queue.removeAll(static_cast<KIMAP::Job *>(job));
+    queue.removeAll(job);
     if (currentJob == job) {
         currentJob = nullptr;
     }
