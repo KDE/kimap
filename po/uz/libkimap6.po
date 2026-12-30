@@ -161,8 +161,8 @@ msgstr "StartTls"
 #, kde-format
 msgid "STARTTLS is not supported by the server, try using SSL/TLS instead."
 msgstr ""
-"Server STARTTLSʼni qöllab-quvvatlamaydi, buning örniga SSL/TLSʼdan "
-"foydalanib köring."
+"Server STARTTLSni qöllab-quvvatlamaydi, buning örniga SSL/TLSdan foydalanib "
+"köring."
 
 #: loginjob.cpp:379
 #, kde-format
