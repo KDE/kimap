@@ -107,7 +107,13 @@ void IdleJob::handleResponse(const Response &response)
 
         } else if (response.content.size() > 2) {
             const QByteArray ba = response.content[2].toString();
-            if (ba == "EXISTS") {
+            if (response.content.size() == 3 && response.content[0].toString() == "*" && (ba == "EXPUNGE" || response.content[1].toString() == "VANISHED")) {
+                // Counts on opposite sides of a removal describe different mailbox states.
+                if (d->messageCount >= 0 || d->recentCount >= 0) {
+                    d->emitStats();
+                }
+                Q_EMIT mailBoxMessagesRemoved(this);
+            } else if (ba == "EXISTS") {
                 if (d->messageCount >= 0) {
                     d->emitStats();
                 }

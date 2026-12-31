@@ -219,6 +219,50 @@ private Q_SLOTS:
         fakeServer.quit();
     }
 
+    void shouldSeparateStatsAcrossRemoval_data()
+    {
+        QTest::addColumn<QByteArray>("removal");
+        QTest::newRow("EXPUNGE") << QByteArray("S: * 2 EXPUNGE");
+        QTest::newRow("VANISHED") << QByteArray("S: * VANISHED 4:6,9");
+    }
+
+    void shouldSeparateStatsAcrossRemoval()
+    {
+        QFETCH(QByteArray, removal);
+        FakeServer server;
+        server.setScenario({FakeServer::preauth(),
+                            R"(C: A000001 SELECT "INBOX")",
+                            "S: A000001 OK SELECT done",
+                            "C: A000002 IDLE",
+                            "S: + OK",
+                            "S: * 8 EXISTS",
+                            removal,
+                            "S: * 1 RECENT",
+                            "S: A000002 OK done idling"});
+        server.startAndWait();
+
+        KIMAP::Session session(QStringLiteral("127.0.0.1"), 5989);
+        auto select = new KIMAP::SelectJob(&session);
+        select->setMailBox(QStringLiteral("INBOX"));
+        QVERIFY(select->exec());
+
+        auto idle = new KIMAP::IdleJob(&session);
+        QSignalSpy stats(idle, &KIMAP::IdleJob::mailBoxStats);
+        QList<qsizetype> statsBeforeRemoval;
+        connect(idle, &KIMAP::IdleJob::mailBoxMessagesRemoved, this, [&]() {
+            statsBeforeRemoval.append(stats.size());
+        });
+        QVERIFY(idle->exec());
+        server.quit();
+
+        QCOMPARE(statsBeforeRemoval, QList<qsizetype>{1});
+        QCOMPARE(stats.size(), 2);
+        QCOMPARE(stats.at(0).at(2).toInt(), 8);
+        QCOMPARE(stats.at(0).at(3).toInt(), -1);
+        QCOMPARE(stats.at(1).at(2).toInt(), -1);
+        QCOMPARE(stats.at(1).at(3).toInt(), 1);
+    }
+
     void shouldResetTimeout_data()
     {
         QTest::addColumn<QList<QByteArray>>("scenario");

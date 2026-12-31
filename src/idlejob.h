@@ -30,15 +30,9 @@ class IdleJobPrivate;
  * for the connection, and the server will send updates
  * about the selected mailbox.
  *
- * Note that although the server may send a variety of
- * responses while the job is running (including EXPUNGE,
- * for example), only RECENT and EXISTS responses are
- * actually reported by this job.
- *
- * The job also processes updates in pairs - if the server
- * sends an EXISTS update but not a RECENT one (because
- * another client is changing the mailbox contents), this
- * job will not report the update.
+ * The job reports message removals and flag changes separately
+ * from mailbox statistics. EXISTS and RECENT are paired when
+ * possible. A missing count is reported as -1.
  *
  * It only makes sense to run this job when the session is
  * in the selected state.
@@ -124,6 +118,14 @@ Q_SIGNALS:
      * \since 4.12
      */
     void mailBoxMessageFlagsChanged(KIMAP::IdleJob *job, qint64 uid);
+
+    /*!
+     * Signals that \a job received an EXPUNGE or VANISHED notification
+     * for one or more messages in the selected mailbox.
+     *
+     * \since 6.10
+     */
+    void mailBoxMessagesRemoved(KIMAP::IdleJob *job);
 
 protected:
     /*!
