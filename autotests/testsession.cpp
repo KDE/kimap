@@ -124,6 +124,23 @@ private Q_SLOTS:
         QCOMPARE(qvariant_cast<KIMAP::Session::State>(arguments.at(1)), KIMAP::Session::Disconnected);
     }
 
+    void shouldStayConnectedIfProxySettingIsUnchanged()
+    {
+        FakeServer fakeServer;
+        fakeServer.setScenario(QList<QByteArray>() << FakeServer::preauth());
+        fakeServer.startAndWait();
+
+        KIMAP::Session s(QStringLiteral("127.0.0.1"), 5989);
+        QSignalSpy spyState(&s, &KIMAP::Session::stateChanged);
+        QSignalSpy spyLost(&s, &KIMAP::Session::connectionLost);
+        QVERIFY(spyState.wait());
+        QCOMPARE(s.state(), KIMAP::Session::Authenticated);
+
+        s.setUseNetworkProxy(false); // the default
+        QVERIFY(!spyLost.wait(500));
+        QCOMPARE(s.state(), KIMAP::Session::Authenticated);
+    }
+
     void shouldRespectStartOrder()
     {
         FakeServer fakeServer;
