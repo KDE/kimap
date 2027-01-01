@@ -15,4 +15,5 @@ Options:
  allow-failing-tests-on: ['Windows']
  tests-run-in-parallel: True
  enable-lsan: True
+ enable-ubsan: true
  run-installed-library-check-on: ['@all']
