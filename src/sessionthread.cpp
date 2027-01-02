@@ -215,6 +215,10 @@ void SessionThread::threadQuit()
 // Called in secondary thread
 void SessionThread::setUseProxyInternal(bool useProxy)
 {
+    if (m_useProxy == useProxy) {
+        return;
+    }
+
     m_useProxy = useProxy;
     if (m_socket != nullptr) {
         if (m_socket->state() != QSslSocket::UnconnectedState) {
